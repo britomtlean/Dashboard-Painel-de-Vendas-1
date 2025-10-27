@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap');
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+    list-style-type: none;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    color: rgb(0, 0, 0);
+    overflow: hidden;
+    @apply bg-linear-to-b from-gray-400 to-gray-500;
+}
+
+
+section {
+    width: 90vw;
+    min-height: 90vw;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+}

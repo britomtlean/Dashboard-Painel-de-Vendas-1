@@ -1,0 +1,108 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "tabela": "produto",
+      "produto": "Creatina",
+      "valor": "44"
+    },
+    {
+      "id": "2",
+      "tabela": "produto",
+      "produto": "PreTreino",
+      "valor": "38"
+    },
+    {
+      "id": "3",
+      "tabela": "produto",
+      "produto": "Whey",
+      "valor": "23"
+    },
+    {
+      "id": "71a2",
+      "tabela": "produto",
+      "produto": "BCAA",
+      "valor": "90"
+    },
+    {
+      "id": "1779",
+      "tabela": "produto",
+      "produto": "Creatina Max",
+      "valor": "90"
+    },
+    {
+      "id": "d042",
+      "tabela": "produto",
+      "produto": "x",
+      "valor": "x"
+    },
+    {
+      "id": "c342",
+      "tabela": "produto",
+      "produto": "r",
+      "valor": "f"
+    },
+    {
+      "id": "e113",
+      "tabela": "produto",
+      "produto": "f",
+      "valor": "d"
+    }
+  ],
+  "funcionarios": [
+    {
+      "id": "1",
+      "tabela": "funcionario",
+      "funcionario": "leaN",
+      "email": "leaN@gmail.com",
+      "senha": "123"
+    },
+    {
+      "id": "2",
+      "tabela": "funcionario",
+      "funcionario": "Matt",
+      "email": "Matt@gmail.com",
+      "senha": "123"
+    },
+    {
+      "id": "3",
+      "tabela": "funcionario",
+      "funcionario": "Brits",
+      "email": "Brits@gmail.com",
+      "senha": "123"
+    },
+    {
+      "id": "2ab4",
+      "tabela": "funcionario",
+      "funcionario": "Rodrigo",
+      "email": "rodrigo@gmail.com",
+      "senha": "12345"
+    }
+  ],
+  "comandas": [
+    {
+      "id": "1",
+      "tabela": "comanda",
+      "funcionario": "leaN",
+      "servico": "tesoura",
+      "data": "23/07/2025",
+      "total": "40"
+    },
+    {
+      "id": "2",
+      "tabela": "comanda",
+      "funcionario": "Matt",
+      "servico": "maquina",
+      "data": "23/07/2025",
+      "total": "30"
+    },
+    {
+      "id": "3",
+      "tabela": "comanda",
+      "funcionario": "Brits",
+      "servico": "reflexo",
+      "data": "23/07/2025",
+      "total": "50"
+    }
+  ]
+}
